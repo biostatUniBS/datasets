@@ -1,0 +1,3 @@
+https://raw.githubusercontent.com/biostatUniBS/datasets/refs/heads/main/vo2max_L08.csv -> https://tinyurl.com/4e3n3f7n
+https://raw.githubusercontent.com/biostatUniBS/datasets/refs/heads/main/TBL_L8_B_tronco_motorie.csv -> https://tinyurl.com/5n7wcey9
+https://raw.githubusercontent.com/biostatUniBS/datasets/refs/heads/main/TBL_L8_C_tronco_motorie_17.csv -> https://tinyurl.com/53k22ark
