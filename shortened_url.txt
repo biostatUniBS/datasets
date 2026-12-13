@@ -3,3 +3,6 @@ https://raw.githubusercontent.com/biostatUniBS/datasets/refs/heads/main/TBL_L8_B
 https://raw.githubusercontent.com/biostatUniBS/datasets/refs/heads/main/TBL_L8_C_tronco_motorie_17.csv -> https://tinyurl.com/53k22ark
 https://raw.githubusercontent.com/biostatUniBS/datasets/refs/heads/main/vo2max_L10_appaiati.csv -> https://tinyurl.com/2a4f8yud
 https://raw.githubusercontent.com/biostatUniBS/datasets/refs/heads/main/caviglia_L10.csv -> https://tinyurl.com/3fdbc6sc
+https://raw.githubusercontent.com/biostatUniBS/datasets/refs/heads/main/piegamenti_L13.csv -> https://tinyurl.com/ymhyyub4
+https://raw.githubusercontent.com/biostatUniBS/datasets/refs/heads/main/trazioni_L12.csv -> https://tinyurl.com/57dnntbe
+https://raw.githubusercontent.com/biostatUniBS/datasets/refs/heads/main/questionario_L11.csv -> https://tinyurl.com/2kchskma
